@@ -1,4 +1,4 @@
-Welcome to the AI-Deep-Learning-Programs-Instalaltion-Guide wiki!
+Welcome to the AI-Deep-Learning-Programs-Instalaltion-Guide wiki! We will be updating it as we come across installing other programs as well.
 
 Guide for Installing AI & Deep Learning Programs (Linux Ubuntu 16.04 – 17)
 
